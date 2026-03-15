@@ -1,0 +1,8 @@
+name: code_exec
+version: "1.0.0"
+description: "Execute Python code in a sandboxed environment"
+type: code_exec
+mode: builtin
+module: tools
+tools: [run_python]
+required_permissions: [code_execution]

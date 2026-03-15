@@ -1,0 +1,8 @@
+name: example_rag
+version: "1.0.0"
+description: "Example RAG skill — search and retrieve from local documents"
+type: rag
+mode: builtin
+module: tools
+tools: [search_documents, get_document]
+required_permissions: [filesystem_read]

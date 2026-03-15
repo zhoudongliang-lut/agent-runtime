@@ -1,0 +1,8 @@
+name: web_search
+version: "1.0.0"
+description: "Search the web and fetch page content"
+type: tool
+mode: builtin
+module: tools
+tools: [search_web, fetch_page]
+required_permissions: [network]
